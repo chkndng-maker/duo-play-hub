@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body {
+    background-color: #faf8f5;
+    color: #1e293b;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB",
+      "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior-y: contain;
+  }
+}
+
+@keyframes floatUpFade {
+  0% {
+    opacity: 0;
+    transform: translateY(20px) scale(0.75);
+  }
+  15% {
+    opacity: 1;
+    transform: translateY(-20px) scale(1.06);
+  }
+  75% {
+    opacity: 0.95;
+    transform: translateY(-220px) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-320px) scale(0.92);
+  }
+}
+
+@keyframes countdownPop {
+  0% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  35% {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes mergeInTop {
+  0% {
+    opacity: 0;
+    transform: translateY(-18px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes mergeInBottom {
+  0% {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-float-emoji {
+  animation: floatUpFade 2.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-countdown-pop {
+  animation: countdownPop 0.38s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-merge-top {
+  animation: mergeInTop 0.5s ease-out forwards;
+}
+
+.animate-merge-bottom {
+  animation: mergeInBottom 0.5s ease-out forwards;
+}
