@@ -13,9 +13,9 @@ export const DIFFICULTIES = {
     shortLabel: '简单',
     totalModules: 4,
     perPlayer: 2,
-    durationSec: 180,
+    durationSec: 300,
     pool: 'core',
-    desc: '共 4 机关（每人 2 关 / 180 秒，基础机关）',
+    desc: '共 4 机关（每人 2 关 / 5 分钟，基础机关）',
   },
   standard: {
     id: 'standard',
@@ -24,9 +24,9 @@ export const DIFFICULTIES = {
     shortLabel: '标准',
     totalModules: 4,
     perPlayer: 2,
-    durationSec: 150,
+    durationSec: 300,
     pool: 'mixed',
-    desc: '共 4 机关（每人 2 关 / 150 秒，混合进阶机关）',
+    desc: '共 4 机关（每人 2 关 / 5 分钟，混合进阶机关）',
   },
   hard: {
     id: 'hard',
@@ -35,9 +35,9 @@ export const DIFFICULTIES = {
     shortLabel: '困难',
     totalModules: 6,
     perPlayer: 3,
-    durationSec: 200,
+    durationSec: 300,
     pool: 'all',
-    desc: '共 6 机关（每人 3 关 / 200 秒，全机关混合）',
+    desc: '共 6 机关（每人 3 关 / 5 分钟，全机关混合）',
   },
   nightmare: {
     id: 'nightmare',
@@ -46,9 +46,9 @@ export const DIFFICULTIES = {
     shortLabel: '噩梦',
     totalModules: 6,
     perPlayer: 3,
-    durationSec: 150,
+    durationSec: 300,
     pool: 'all',
-    desc: '共 6 机关（每人 3 关 / 150 秒，全机关高压）',
+    desc: '共 6 机关（每人 3 关 / 5 分钟，全机关高压）',
   },
 };
 
